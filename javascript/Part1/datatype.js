@@ -18,7 +18,7 @@ Symbol
 
 let score = 183;
 let name = "pratik.com"
-let istloggedin = false 
+let isloggedin = false 
 
 // object :- way of defining objects
 let gametypes = ["kho-kho", "vollyball", "Kabbadi", "Football"]

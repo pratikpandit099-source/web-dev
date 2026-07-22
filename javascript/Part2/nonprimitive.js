@@ -3,7 +3,7 @@ const username = {
     isloggedin : "true",
 
 }; // we can use const to declare a object means the size or space 
-// in the memory is csame but the data is primitive ,we can change
+// in the memory is same but the data is primitive ,we can change
 
 username.firstname = "Mr. Pratik"
 username.lastname = "Pandit"

@@ -36,7 +36,8 @@ console.log(softCopyTeas)
 let topCities = ["Berlin", "Singapur", "New York"];
 let hardCopyCities = topCities.slice();
 topCities.pop();
-//console.log(hardCopyCitis);
+
+console.log(topCities);
 
 //8
 let europianCities =["Paris","Rome"]
@@ -54,5 +55,5 @@ console.log(menuLength);
 
 //10
  let cityBucketList =["kyoto","London","Cape Town","Vancouver"]
-let isLondonInList = cityBucketList.includes("london")
+let isLondonInList = cityBucketList.includes("London")
 console.log(isLondonInList)

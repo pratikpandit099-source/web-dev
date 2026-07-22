@@ -25,7 +25,7 @@ console.log(lastName);
 
 let myString = "Hello";
 let myStringOne = "Hola Amigo";
-let userName = "Patik";
+let userName = "Pratik";
 
 let oldString = myString + " "+ myStringOne;
 console.log(oldString);
