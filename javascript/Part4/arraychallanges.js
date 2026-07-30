@@ -23,7 +23,7 @@ citisVisited.push( "Berlin")
 console.log(citisVisited)
 
 //5 
-let teaOrders = ["chai", "iced tea", "matcha", "earl grey"]
+let teaOrders = ["chai", "iced tea", "matcha", "earl grey","black tea"]
 const lastOrder=teaOrders.pop("earl grey")
 console.log(lastOrder)
 
